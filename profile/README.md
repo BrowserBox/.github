@@ -2,7 +2,7 @@
 
 *Secure browsing, source-code safety, and cross-platform magic.*
 
-Welcome to **BrowserBox**—where we build tools to lock down the web without locking you in. Our flagship? [BrowserBox RBI](https://github.com/BrowserBox/BrowserBox)—remote browser isolation that’s stable across macOS, Linux, and Windows, trusted by 50+ companies and over 9,000 users. No data sold, just pure security and flexibility.
+Welcome to **BrowserBox**—where we build tools to lock down the web without locking you in. Our flagship? [BrowserBox RBI](https://github.com/BrowserBox/BrowserBox)—remote browser isolation that’s stable across macOS, Linux, and Windows, trusted by 60+ companies and over 10,000 users. No data sold, just pure security and flexibility.
 
 ## What We’re About
 
@@ -12,7 +12,7 @@ Welcome to **BrowserBox**—where we build tools to lock down the web without lo
 
 ## Dive In
 
-* **Get Licensed**: [getbrowserbox.com](https://browse.cloudtabs.net/l) (starting at \$39/person/year for non-profits).
+* **Get Licensed**: [getbrowserbox.com](https://browse.cloudtabs.net/l) (starting at \$49/person/year for government/non-profit, and \$119/person/year for commercial).
 * **Request a Demo**: [sales@dosaygo.com](mailto:sales@dosaygo.com)
 * **Explore More**: [dosaygo.com](https://dosaygo.com) for the full scoop.
 
